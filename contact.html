@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - WEDDING PLANNER</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="contact-page">
+  <!-- Header -->
+  <header>
+    <nav>
+      <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page">
+    <h1 style="text-align:center; color:#c2185b; font-size: 32px;"> CONTACT</h1>
+    <form id="contactForm" class="contact-form">
+      <label for="name">YOUR NAME</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">YOUR EMAIL</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">YOUR MESSAGE</label>
+      <textarea id="message" placeholder="Write your message..." required></textarea>
+
+      <button type="submit">SEND MESSAGE</button>
+      <p id="contact-status" class="status"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
